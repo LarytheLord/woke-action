@@ -41,6 +41,8 @@ Inputs to configure the `woke` GitHub Actions.
 | `workdir`        | `.`                   | (Optional) Run `woke` this working directory relative to the root directory.                      |
 | `github-token`   | `${{ github.token }}` | (Optional) Custom GitHub Access token (ie `${{ secrets.MY_CUSTOM_TOKEN }}`).                      |
 
+Recursive globs in `woke-args` are supported (for example `**/*.md`).
+
 ## License
 
 This application is licensed under the MIT License, you may obtain a copy of it

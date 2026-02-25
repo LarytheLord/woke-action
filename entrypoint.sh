@@ -4,6 +4,9 @@ set -e
 
 cd "${GITHUB_WORKSPACE}/${INPUT_WORKDIR}" || exit 1
 
+# Enable recursive globs in INPUT_WOKE_ARGS (e.g. **/*.md).
+shopt -s globstar
+
 TEMP_PATH="$(mktemp -d)"
 PATH="${TEMP_PATH}:$PATH"
 
